@@ -1,0 +1,9 @@
+{
+  "name": "tokenlens-test-design-system",
+  "version": "1.0.0",
+  "description": "Test design system repo for TokenLens",
+  "private": true,
+  "devDependencies": {
+    "tailwindcss": "^3.4.0"
+  }
+}
