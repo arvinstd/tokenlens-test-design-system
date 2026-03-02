@@ -5,7 +5,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Brand colors — some will match Figma, some will drift
+        // Brand colors (no Figma counterpart → will show as "No Figma")
         primary: {
           50: '#EFF6FF',
           100: '#DBEAFE',
@@ -30,21 +30,6 @@ export default {
           800: '#5B21B6',
           900: '#4C1D95',
         },
-        success: {
-          DEFAULT: '#22C55E',
-          light: '#86EFAC',
-          dark: '#15803D',
-        },
-        warning: {
-          DEFAULT: '#F59E0B',
-          light: '#FDE68A',
-          dark: '#B45309',
-        },
-        error: {
-          DEFAULT: '#EF4444',
-          light: '#FCA5A5',
-          dark: '#B91C1C',
-        },
         neutral: {
           50: '#FAFAFA',
           100: '#F5F5F5',
@@ -59,56 +44,57 @@ export default {
         },
       },
       spacing: {
-        // Design system spacing scale
-        '0.5': '2px',
-        '1': '4px',
-        '1.5': '6px',
-        '2': '8px',
-        '3': '12px',
-        '4': '16px',
-        '5': '20px',
-        '6': '24px',
-        '8': '32px',
-        '10': '40px',
-        '12': '48px',
-        '16': '64px',
-        '20': '80px',
-        '24': '96px',
+        // ✅ Matches Figma spacing tokens (raw pixel values)
+        '2': '2',
+        '4': '4',
+        '5': '5',
+        '6': '6',
+        '8': '8',
+        '10': '10',
+        '16': '16',
+        '20': '20',
+        // Extra code-only tokens (will show as "No Figma")
+        '12': '12',
+        '24': '24',
+        '32': '32',
       },
       fontSize: {
+        // Some will match Figma typography sizes
+        'base': '16px',
         'xs': '12px',
         'sm': '14px',
-        'base': '16px',
         'lg': '18px',
         'xl': '20px',
         '2xl': '24px',
-        '3xl': '30px',
         '4xl': '36px',
         '5xl': '48px',
+        '6xl': '56px',
       },
       fontWeight: {
-        light: '300',
         normal: '400',
         medium: '500',
-        semibold: '600',
         bold: '700',
+        extrabold: '800',
       },
       lineHeight: {
-        tight: '20px',
-        snug: '22px',
         normal: '24px',
+        tight: '20px',
         relaxed: '28px',
-        loose: '32px',
       },
       borderRadius: {
-        'none': '0px',
+        // ✅ Matches Figma border-radius tokens (raw values)
+        '2': '2',
+        '4': '4',
+        '17': '17',
+        '20': '20',
+        '31': '31',
+        '100': '100',
+        // Extra code-only tokens
         'sm': '4px',
-        'DEFAULT': '8px',
-        'md': '8px',
-        'lg': '12px',
-        'xl': '16px',
-        '2xl': '24px',
-        'full': '9999px',
+        'md': '8',
+        'lg': '12',
+        'xl': '16',
+        'full': '9999',
       },
       boxShadow: {
         'sm': '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
